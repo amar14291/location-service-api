@@ -80,7 +80,7 @@ Before evaluating the circular distance condition, an additional **bounding-box 
 
 That is simple to reason about, easy to test, and sufficient for typical challenge-sized datasets. It is **not** aimed at millions of points in production; the section below describes how the service would evolve for that scale.
 
-## Future roadmap (Need to analyze): scaling to millions of points
+## Future roadmap (approaches to evaluate depending on workload and infrastructure constraints): scaling to millions of points
 
 To evolve this service for a production environment with **millions** of records, three primary scaling paths are worth evaluating:
 
