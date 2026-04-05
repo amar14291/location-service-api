@@ -1,0 +1,40 @@
+{
+  "locations": [
+    {
+      "type": "Restaurant",
+      "opening-hours": "10:00AM-11:00PM",
+      "image": "https://tinyurl.com",
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "R1",
+      "coordinates": "x=1,y=1",
+      "radius": 1
+    },
+    {
+      "type": "Restaurant",
+      "opening-hours": "10:00AM-11:00PM",
+      "image": "https://tinyurl.com",
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "R2",
+      "coordinates": "x=2,y=2",
+      "radius": 2
+    },
+    {
+      "type": "Restaurant",
+      "opening-hours": "10:00AM-11:00PM",
+      "image": "https://tinyurl.com",
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "R3",
+      "coordinates": "x=5,y=5",
+      "radius": 1
+    },
+    {
+      "type": "Restaurant",
+      "opening-hours": "10:00AM-11:00PM",
+      "image": "https://tinyurl.com",
+      "id": "10000000-0000-4000-8000-000000000004",
+      "name": "R4",
+      "coordinates": "x=2,y=3",
+      "radius": 5
+    }
+  ]
+}

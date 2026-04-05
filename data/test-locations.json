@@ -1,0 +1,13 @@
+{
+  "locations": [
+    {
+      "name": "Test Restaurant",
+      "type": "Restaurant",
+      "id": "19e1545c-9b65-4d83-82f9-7fcad4a23114",
+      "opening-hours": "10:00AM-11:00PM",
+      "image": "https://tinyurl.com",
+      "coordinates": "x=10,y=10",
+      "radius": 2
+    }
+  ]
+}
